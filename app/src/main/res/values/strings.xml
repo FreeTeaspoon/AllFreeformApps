@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">All Freeform Apps</string>
+    <string name="xposed_description">Puts every launcher app in HyperOS floating-window Available apps, including apps Xiaomi marks as not resizeable such as Revolut.</string>
+</resources>
