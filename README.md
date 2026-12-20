@@ -1,5 +1,11 @@
 # All Freeform Apps
 
+> **Archived** — Development moved to **HyperOS Tweaks 2.4.0** under **Floating windows**.
+> The combined project is private. For migration, disable this standalone
+> module, grant HyperOS Tweaks access to System Framework and Security Center, Security Core and System Launcher,
+> turn on **Floating windows** and reboot. For rollback, turn off the combined
+> feature, re-enable this module and reboot. Keep only one implementation enabled.
+
 LSPosed module for HyperOS 4 that puts every launcher app in the floating-window
 **Available apps** list, including apps Xiaomi treats as not resizeable.
 
